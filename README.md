@@ -1,59 +1,37 @@
-# Hey, I'm Kurtis Dunn 👋
+# Kurtis Dunn
 
-**Senior Technologist | Product Builder | Infrastructure Operator**
+I connect business systems, replace manual work and run the AWS infrastructure behind it, for small businesses, growing teams and government. You get a fixed price and you own the code.
 
-I’m not the loudest person in the room; I’m the one who did the homework before walking in. With two decades of experience across government and enterprise, I build complex systems that are designed to survive an audit, not just a demo.
+**[See what I build, with prices](https://kurtisdunn.com.au)**
 
-Currently leading technology delivery in the public sector while operating a portfolio of SaaS products focused on automation and developer tooling.
+## What I do
 
----
+- **Connected systems:** the tools you already pay for, passing data so nobody retypes it.
+- **Apps and portals:** one place to see who owns each request and what happens next.
+- **AI with guardrails:** AI does the routine reading and drafting, and a person approves it.
+- **Cloud and care:** AWS set up as code, with versioned releases, monitoring and rollback.
 
-## 🧠 The Approach
+20+ years building business systems. AWS certified in Solutions Architect, DevOps Engineer and Security Specialist.
 
-I value substance over spin. I work best with people who know the problem they are trying to solve and want a collaborator who tells the truth rather than delivering a pitch. 
+## My own products
 
-- **Cloud & Infrastructure** — AWS-native (Lambda, ECS/Fargate, EventBridge). Architecture built for real-world load and security compliance.
-- **DevOps & Delivery** — Infrastructure as Code (Terraform/CloudFormation) and CI/CD pipelines that actually remove friction.
-- **Business Automation** — Eliminating the manual overhead that quietly kills margins.
-- **SaaS Product Engineering** — Full-stack delivery from the first line of code to production scale.
+- A marketplace for captive-bred reptiles, with a public API.
+- A multi-tenant backend for collecting overdue invoices.
+- An AI tool for writing LinkedIn posts, and native macOS apps.
 
----
+Their code is private.
 
-## 🚀 Active Projects
+## Open source
 
-| Project | Description | Stack |
-|---|---|---|
-| **[Balancd](https://www.fetchr.com.au)** | Accounts receivable automation that quietly collects what you're owed. | Next.js · AWS · Stripe · Fintech APIs |
-| **[kurtisdunn.com.au](https://www.kurtisdunn.com.au)** | Consulting for leaders tired of talk and ready for delivery. | Next.js · AWS · Node 22 |
-| **Herpify** | A specialist marketplace platform serving a high-scale niche. | Next.js · PostgreSQL · Prisma |
+- **[postgres-gfs-backup](https://github.com/kurtisdunn/postgres-gfs-backup):** daily PostgreSQL backups to S3 with daily, weekly and monthly retention. It runs on ECS Fargate only while a backup is running, against a read replica.
+- **[Animatrix](https://github.com/kurtisdunn/animatrix):** a Matrix-inspired theme for VS Code.
 
----
+My older repositories are archived and kept as history.
 
-## 🛠️ Tech Stack
+## Tools I use most
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white)
+TypeScript, Node.js, Next.js, PostgreSQL, AWS, Docker and Terraform.
 
----
+## Get in touch
 
-## 📊 GitHub Stats
-
-![](https://github-readme-stats.vercel.app/api?username=kurtisdunn&theme=dark&hide_border=true&include_all_commits=true&count_private=true)
-![](https://github-readme-streak-stats.herokuapp.com/?user=kurtisdunn&theme=dark&hide_border=true)
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=kurtisdunn&theme=dark&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
-
----
-
-## 📬 Get In Touch
-
-I keep my engagement list short to ensure quality. I prefer a considered conversation over a cold pitch any day.
-
-- 🌐 [kurtisdunn.com.au](https://kurtisdunn.com.au)
-- 💼 [LinkedIn](https://www.linkedin.com/in/your-profile)
-- ✉️ Open to select consulting engagements in cloud architecture, DevOps strategy, and SaaS delivery.
+Send a project brief or book a call at [kurtisdunn.com.au](https://kurtisdunn.com.au).
